@@ -1,2 +1,2 @@
 # pizza-sales-analysis
-SQL and Power BI project to analyze pizza sales, revenue, customer orders, and product performance.
+End-to-end Pizza Sales Analysis project using Excel, MySQL and Power BI, featuring SQL business analysis, DAX measures and interactive dashboards.
