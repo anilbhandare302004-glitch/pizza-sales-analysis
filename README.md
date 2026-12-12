@@ -61,15 +61,15 @@ Revenue is calculated as quantity multiplied by unit price. Unique orders are co
 
 Six KPI cards, daily and hourly order trends, monthly revenue trends, and revenue by pizza category and size. Date, category and size slicers allow users to explore the results.
 
-![Sales Overview](06_Screenshots/01_Sales_Overview.png)
+![Sales Overview](06_Screenshot/Screenshot%20%28629%29.png)
 
 ### Page 2 — Best & Worst Sellers
 
 Six ranking charts showing the top and bottom five pizza types by revenue, quantity and unique orders, with interactive slicers and page navigation.
 
-![Best and Worst Sellers](06_Screenshots/02_Best_Worst_Sellers.png)
+![Best and Worst Sellers](06_Screenshot/Screenshot%20%28630%29.png)
 
-[View dashboard PDF](05_PowerBI/Pizza_Sales_Dashboard.pdf) · [Download Power BI report](05_PowerBI/Pizza_Sales_Dashboard.pbix)
+[View dashboard PDF](05_Power%20bi/Pizza_Sales_Dashboard.pdf) · [Download Power BI report](05_Power%20bi/Pizza_Sales_Dashboard.pbix)
 
 ## Key findings and recommendations
 
@@ -89,21 +89,21 @@ Six ranking charts showing the top and bottom five pizza types by revenue, quant
 
 ```text
 Pizza-Sales-Analysis/
-├── 01_Raw_Data/
-├── 02_Cleaned_Data/
+├── 01_Raw data/
+├── 02_Cleaned data/
 ├── 03_Excel/
 │   └── Pizza_Sales_Data_Analysis.xlsx
-├── 04_SQL/
+├── 04_Sql/
 │   ├── 01_database_setup.sql
 │   ├── 02_data_import.sql
 │   ├── 03_create_view.sql
 │   └── 04_sales_analysis.sql
-├── 05_PowerBI/
+├── 05_Power bi/
 │   ├── Pizza_Sales_Dashboard.pbix
 │   └── Pizza_Sales_Dashboard.pdf
-├── 06_Screenshots/
-│   ├── 01_Sales_Overview.png
-│   └── 02_Best_Worst_Sellers.png
+├── 06_Screenshot/
+│   ├── Screenshot (629).png
+│   └── Screenshot (630).png
 ├── 07_Documentation/
 │   ├── Business_Insights.md
 │   └── Project_Report.pdf
@@ -113,7 +113,7 @@ Pizza-Sales-Analysis/
 ## How to run the project locally
 
 1. Download or clone the repository and open the Excel workbook to review the validation and PivotTables.
-2. In MySQL Workbench, run `04_SQL/01_database_setup.sql` against a fresh project database.
+2. In MySQL Workbench, run `04_Sql/01_database_setup.sql` against a fresh project database.
 3. Check the server's `secure_file_priv` setting. Copy the CSVs into the permitted import directory and update the local paths in the import script. Import parent tables before dependent tables (orders, pizza_types, pizzas, order_details). If using a temporary staging table for orders, create and populate it in the same session before transferring the records. Commit changes if autocommit is disabled.
 4. Verify the four table counts, then run `03_create_view.sql` and `04_sales_analysis.sql` in the `pizza_sales` database.
 5. Open the PBIX file in Power BI Desktop. The report uses imported data; refreshing from MySQL requires a running local server, MySQL Connector/NET, the SQL view and valid local credentials with read access. Update the data source settings if necessary. No database password is distributed with this project.
